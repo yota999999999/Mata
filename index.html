@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Overlay Mata VTuber</title>
+
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    background: transparent;
+    overflow: hidden;
+}
+
+/* CONTAINER MATA */
+.mata {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px; /* UBAH UKURAN DI SINI */
+    pointer-events: none;
+}
+
+/* VIDEO */
+.mata video {
+    width: 100%;
+    height: auto;
+}
+</style>
+</head>
+
+<body>
+
+<div class="mata">
+    <video autoplay loop muted playsinline>
+        <source src="mata.mp4" type="video/mp4">
+    </video>
+</div>
+
+</body>
+</html>
